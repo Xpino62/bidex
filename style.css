@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #0e0f12;
+  color: #fff;
+  text-align: center;
+}
+h1, h2 {
+  margin: 1rem 0;
+}
+.script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3rem;
+  color: #ff6aa2;
+}
+.subtitle { color: #ccc; }
+.btn {
+  padding: .8rem 1.2rem;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #ff6aa2, #8a7dff);
+  color: white;
+  cursor: pointer;
+}
+.date-badge {
+  margin-top: 1rem;
+  padding: .4rem 1rem;
+  border-radius: 20px;
+  background: #222;
+  display: inline-block;
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.timer div {
+  background: #1a1c24;
+  padding: 1rem;
+  border-radius: 10px;
+}
+.paper {
+  background: white;
+  color: #222;
+  padding: 1rem;
+  border-radius: 1000px;
+  max-width: 500px;
+  margin: auto;
+}
+.signature {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2rem;
+  color: #ff6aa2;
+}
+.gallery .grid {
+  columns: 2;
+  gap: 1rem;
+  max-width: 800px;
+  margin: auto;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.footer {
+  margin-top: 3rem;
+  padding: 1rem;
+  font-size: .9rem;
+  color: #aaa;
+}
+#confetti {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+.video-section {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 900px;
+}
+
+.birthday-video {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
